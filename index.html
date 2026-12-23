@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Vasaguddam Varshitha, a B.Tech Computer Science and Engineering student building full-stack web applications.">
+  <title>Vasaguddam Varshitha | B.Tech Student Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Skip link for keyboard accessibility -->
+  <a class="skip-link" href="#home">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Portfolio Home">
+        <span class="brand-mark" aria-hidden="true">VV</span>
+        <span class="brand-text">Vasaguddam Varshitha</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME / HERO SECTION -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            B.Tech CSE · Class of 2028
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="highlight">Vasaguddam Varshitha</span>
+          </h1>
+          <p class="hero-subtitle">B.Tech Student &amp; Aspiring Full-Stack Developer</p>
+          <p class="hero-description">
+            I'm a B.Tech student passionate about technology and software development. I love exploring new technologies, building practical web applications, and sharpening my problem-solving skills across frontend interfaces, backend APIs, and relational databases.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-frame">
+            <img
+              src="assets/profile-avatar.svg"
+              alt="Monogram avatar for Vasaguddam Varshitha"
+              class="profile-image"
+              width="400"
+              height="400"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">About Me</span>
+          <h2 class="section-title">Getting to Know Me</h2>
+          <p class="section-subtitle">
+            An overview of my academic background, career focus, and areas I am actively building.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="info-card about-main">
+            <h3>Personal Introduction</h3>
+            <p>
+              I am <strong>Vasaguddam Varshitha</strong>, a B.Tech student studying <strong>Computer Science and Engineering</strong> at <strong>Manipal University Jaipur</strong>. I enjoy designing and developing full-stack web applications that connect responsive user interfaces to reliable REST APIs and persistent SQL databases.
+            </p>
+            <p>
+              I like breaking down real-world problems into clean, readable code and steadily strengthening my fundamentals in programming, UI design, testing, and version control workflows.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="icon-badge" aria-hidden="true">🎓</div>
+            <h3>Education Background</h3>
+            <p>
+              Currently pursuing a Bachelor of Technology (B.Tech) degree in <strong>Computer Science and Engineering</strong> at Manipal University Jaipur. Graduation expected in <strong>2028</strong>.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="icon-badge" aria-hidden="true">💡</div>
+            <h3>Career Interests</h3>
+            <p>
+              I am interested in full-stack web development, software engineering, and database-driven applications. I enjoy building user-friendly products, solving real-world problems through code, collaborating with teams, and continuously improving my technical skills.
+            </p>
+          </article>
+
+          <article class="info-card about-wide">
+            <div class="icon-badge" aria-hidden="true">🎯</div>
+            <h3>Learning Goals</h3>
+            <ul class="clean-list">
+              <li>Strengthen core fundamentals in HTML5, CSS3, and modern Vanilla JavaScript.</li>
+              <li>Build, test, and deploy RESTful APIs using Node.js, Express.js, and SQLite.</li>
+              <li>Improve problem-solving skills using Python, Java, and SQL queries.</li>
+              <li>Follow clean Git and GitHub workflows for version control and documentation.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Technical Skills</span>
+          <h2 class="section-title">Technologies I Work With</h2>
+          <p class="section-subtitle">
+            Core programming languages and web technologies used across my coursework and personal projects.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-code" aria-hidden="true">&lt;&gt;</span>
+            </div>
+            <h3>HTML</h3>
+            <p>Semantic page structure, forms, accessible markup, and clean document layouts (HTML5).</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-code" aria-hidden="true">#</span>
+            </div>
+            <h3>CSS</h3>
+            <p>Responsive styling with Flexbox, Grid, custom properties, transitions, and media queries (CSS3).</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-code" aria-hidden="true">JS</span>
+            </div>
+            <h3>JavaScript</h3>
+            <p>DOM manipulation, event handling, form validation, asynchronous fetch requests, and UI interactivity.</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-code" aria-hidden="true">Py</span>
+            </div>
+            <h3>Python</h3>
+            <p>General-purpose scripting, programming fundamentals, logic building, and problem solving.</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-code" aria-hidden="true">Jv</span>
+            </div>
+            <h3>Java</h3>
+            <p>Object-oriented programming concepts, core syntax, and data structures practice.</p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-code" aria-hidden="true">DB</span>
+            </div>
+            <h3>SQL</h3>
+            <p>Relational tables, CRUD queries, filtering, primary keys, foreign keys, and parameterised queries.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Education</span>
+          <h2 class="section-title">Academic Background</h2>
+          <p class="section-subtitle">
+            Formal education and foundational computer science coursework.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card">
+            <div class="timeline-badge">Current</div>
+            <h3>Bachelor of Technology (B.Tech)</h3>
+            <p class="timeline-org">Manipal University Jaipur</p>
+            <div class="timeline-meta">
+              <span><strong>Branch:</strong> Computer Science and Engineering</span>
+              <span><strong>Graduation Year:</strong> 2028</span>
+              <span><strong>Location:</strong> Jaipur, Rajasthan</span>
+            </div>
+            <p class="timeline-note">
+              Relevant coursework: Programming in C &amp; Python, Data Structures, Database Management Systems (DBMS).
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Projects</span>
+          <h2 class="section-title">Selected Projects</h2>
+          <p class="section-subtitle">
+            Full-stack and frontend web applications demonstrating responsive design, REST APIs, databases, and authentication.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-thumb">
+              <img
+                src="assets/path-pulse-preview.svg"
+                alt="Preview graphic for Path Pulse Dashboard"
+                loading="lazy"
+              >
+              <span class="project-flag flag-neutral">In Progress</span>
+            </div>
+            <div class="project-body">
+              <h3>Path Pulse Dashboard</h3>
+              <p>
+                Dashboard concept exploring structured data presentation and clean visual metrics. Detailed write-up and source repository link will be added once published.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Dashboard UI</li>
+                <li>Web App</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline repo-info-btn"
+                  data-project="Path Pulse Dashboard"
+                >
+                  Repository Soon
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <img
+                src="assets/todo-app-preview.svg"
+                alt="Illustration of TaskFlow Online To-Do and Task Management Application"
+                loading="lazy"
+              >
+              <span class="project-flag flag-featured">Full-Stack App</span>
+            </div>
+            <div class="project-body">
+              <h3>TaskFlow — Task Management App</h3>
+              <p>
+                Full-stack task manager with priority levels, due dates, categories, live search, status filtering, summary counts, and persistent SQLite storage via an Express REST API.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5 / CSS3</li>
+                <li>JavaScript</li>
+                <li>Node.js &amp; Express</li>
+                <li>SQLite</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline repo-info-btn"
+                  data-project="TaskFlow — Task Management App"
+                >
+                  Repository Soon
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb">
+              <img
+                src="assets/blog-app-preview.svg"
+                alt="Illustration of Inkwell Journal Blog Management Website"
+                loading="lazy"
+              >
+              <span class="project-flag flag-featured">Full-Stack App</span>
+            </div>
+            <div class="project-body">
+              <h3>Inkwell Journal — Blog Platform</h3>
+              <p>
+                Editorial blog platform with public post listing, category filters, keyword search, article pages, bcrypt-protected admin login, SQLite-backed sessions, and a post CRUD dashboard.
+              </p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>HTML5 / CSS3</li>
+                <li>JavaScript</li>
+                <li>Node.js &amp; Express</li>
+                <li>SQLite &amp; bcrypt</li>
+              </ul>
+              <div class="project-actions">
+                <button
+                  type="button"
+                  class="btn btn-sm btn-outline repo-info-btn"
+                  data-project="Inkwell Journal — Blog Platform"
+                >
+                  Repository Soon
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE / LEARNING & DEVELOPMENT SECTION -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Development</span>
+          <h2 class="section-title">Learning &amp; Project Experience</h2>
+          <p class="section-subtitle">
+            Hands-on software development practice through independent web projects and computer science coursework.
+          </p>
+        </div>
+
+        <div class="learning-grid">
+          <article class="learning-card">
+            <span class="learning-period">2026 · Independent Projects</span>
+            <h3>Full-Stack Web Development</h3>
+            <p class="learning-role">Frontend, REST APIs &amp; Relational Databases</p>
+            <p>
+              Designed and built complete web applications covering responsive layouts, Express.js REST APIs, persistent SQLite databases with parameterised queries, input validation, bcrypt password hashing, and session-based authentication.
+            </p>
+          </article>
+
+          <article class="learning-card">
+            <span class="learning-period">Ongoing</span>
+            <h3>Academic Lab Work &amp; Coding Practice</h3>
+            <p class="learning-role">B.Tech Computer Science Coursework</p>
+            <p>
+              Practising foundational programming in Python, Java, and SQL alongside web fundamentals (HTML, CSS, JavaScript) and version control using Git and GitHub.
+            </p>
+            <ul class="clean-list compact-list">
+              <li>Writing modular, well-commented, and maintainable source code.</li>
+              <li>Testing forms, API responses, error states, and responsive mobile layouts.</li>
+              <li>Maintaining clear project documentation and setup guides.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Contact</span>
+          <h2 class="section-title">Get in Touch</h2>
+          <p class="section-subtitle">
+            Have a question or want to connect about software development opportunities? Send a message below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-info">
+            <h3>Contact Details</h3>
+            <p>
+              Feel free to reach out directly via email or use the validated message form.
+            </p>
+
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <a class="contact-value contact-link" href="mailto:varshitharajkumar329@gmail.com">varshitharajkumar329@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Anantapur, Andhra Pradesh, India</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">University</span>
+              <span class="contact-value">Manipal University Jaipur, Rajasthan</span>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Phone</span>
+              <a class="contact-value contact-link" href="tel:+917799184479">+91 77991 84479</a>
+            </div>
+
+            <div class="static-notice" role="note">
+              <strong>How this form works:</strong> Submitting validates your message in the browser and prepares a ready-to-send email draft in your default mail client (<code>mailto:</code>).
+            </div>
+          </aside>
+
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                >
+                <small class="field-error" id="nameError" role="alert"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                >
+                <small class="field-error" id="emailError" role="alert"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject <span aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="What is this message about?"
+                required
+              >
+              <small class="field-error" id="subjectError" role="alert"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message <span aria-hidden="true">*</span></label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Write your message (at least 10 characters)..."
+                required
+              ></textarea>
+              <small class="field-error" id="messageError" role="alert"></small>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <button type="reset" class="btn btn-secondary">Clear Form</button>
+            </div>
+
+            <div id="formFeedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p>&copy; <span id="currentYear">2026</span> Vasaguddam Varshitha. All rights reserved.</p>
+      <a href="#home" class="footer-link">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button
+    type="button"
+    id="scrollTopBtn"
+    class="scroll-top-btn"
+    aria-label="Scroll back to top"
+    title="Back to top"
+  >
+    &uarr;
+  </button>
+
+  <!-- Reusable Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

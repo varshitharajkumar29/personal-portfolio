@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Path Pulse Dashboard preview graphic">
+  <defs>
+    <linearGradient id="ppBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#ppBg)"/>
+  <rect x="28" y="24" width="584" height="312" rx="14" fill="#ffffff" fill-opacity="0.06" stroke="#60a5fa" stroke-opacity="0.28"/>
+  <rect x="28" y="24" width="584" height="42" rx="14" fill="#0f172a" fill-opacity="0.6"/>
+  <circle cx="54" cy="45" r="5" fill="#f87171"/>
+  <circle cx="72" cy="45" r="5" fill="#fbbf24"/>
+  <circle cx="90" cy="45" r="5" fill="#34d399"/>
+  <text x="116" y="49" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Path Pulse Dashboard</text>
+  <rect x="52" y="90" width="164" height="74" rx="10" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.35"/>
+  <rect x="238" y="90" width="164" height="74" rx="10" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.35"/>
+  <rect x="424" y="90" width="164" height="74" rx="10" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.35"/>
+  <rect x="70" y="108" width="68" height="10" rx="5" fill="#60a5fa" opacity="0.7"/>
+  <rect x="70" y="128" width="96" height="18" rx="6" fill="#f8fafc" opacity="0.88"/>
+  <rect x="256" y="108" width="68" height="10" rx="5" fill="#38bdf8" opacity="0.7"/>
+  <rect x="256" y="128" width="84" height="18" rx="6" fill="#f8fafc" opacity="0.88"/>
+  <rect x="442" y="108" width="68" height="10" rx="5" fill="#93c5fd" opacity="0.7"/>
+  <rect x="442" y="128" width="108" height="18" rx="6" fill="#f8fafc" opacity="0.88"/>
+  <rect x="52" y="186" width="536" height="126" rx="10" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.28"/>
+  <path d="M84 282 L156 244 L228 260 L300 220 L372 236 L444 202 L516 218 L556 198" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="156" cy="244" r="5" fill="#f8fafc"/>
+  <circle cx="300" cy="220" r="5" fill="#f8fafc"/>
+  <circle cx="444" cy="202" r="5" fill="#f8fafc"/>
+  <circle cx="556" cy="198" r="5" fill="#60a5fa"/>
+</svg>
