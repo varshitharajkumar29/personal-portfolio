@@ -7,7 +7,7 @@ A responsive personal portfolio website presenting my academic background, techn
 ## Live Deployment
 
 - **Live Website URL:** *Pending deployment (ready for Vercel / Netlify — `vercel.json` included)*
-- **GitHub Repository:** *Pending upload*
+- **GitHub Repository:** [https://github.com/varshitharajkumar29/personal-portfolio](https://github.com/varshitharajkumar29/personal-portfolio) *(push pending)*
 
 ---
 
@@ -67,7 +67,7 @@ No backend API endpoints are exposed by this project.
 
 1. Clone the repository:
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/varshitharajkumar29/personal-portfolio.git
    cd personal-portfolio
    ```
 2. Open `index.html` directly in any browser, **or** run a local static server:
@@ -97,4 +97,4 @@ No backend API endpoints are exposed by this project.
 
 **Vasaguddam Varshitha**  
 B.Tech Computer Science and Engineering · Manipal University Jaipur (Class of 2028)  
-Email: `varshitharajkumar329@gmail.com`
+Email: `varshitharajkumar329@gmail.com` · GitHub: [@varshitharajkumar29](https://github.com/varshitharajkumar29)
