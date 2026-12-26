@@ -6,8 +6,8 @@ A responsive personal portfolio website presenting my academic background, techn
 
 ## Live Deployment
 
-- **Live Website URL:** *Pending deployment (ready for Vercel / Netlify — `vercel.json` included)*
-- **GitHub Repository:** [https://github.com/varshitharajkumar29/personal-portfolio](https://github.com/varshitharajkumar29/personal-portfolio) *(push pending)*
+- **Live Website URL:** [https://varshitharajkumar29.github.io/personal-portfolio/](https://varshitharajkumar29.github.io/personal-portfolio/)
+- **GitHub Repository:** [https://github.com/varshitharajkumar29/personal-portfolio](https://github.com/varshitharajkumar29/personal-portfolio)
 
 ---
 
